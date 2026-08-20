@@ -1,0 +1,1 @@
+const w=document.getElementById('wishlist');let ids=getWish();let list=products.filter(p=>ids.includes(p.id));w.innerHTML=list.length?list.map(productCard).join(''):'<div class="empty"><h2>Your wishlist is empty</h2><p>Tap ♡ on products you love.</p><a class="primary" href="products.html">Explore products</a></div>';
